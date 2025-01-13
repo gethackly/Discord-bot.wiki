@@ -57,13 +57,6 @@ The Project Task Bot will assist in managing and tracking projects within the Di
   - Should we use a GitHub webhook for this?
   - What should the notification message include to inform contributors?
 
----
-
-### **Instructions for Contributors:**
-- Think through the missing steps for each feature.
-- Complete the sections by adding technical details while keeping it simple and clear.
-- Ask questions if any part seems unclear or too vague.
-
 
 ---
 
