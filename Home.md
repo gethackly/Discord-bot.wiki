@@ -18,7 +18,7 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 ---
 
 # 2️⃣ Pseudocode the Features
-Together, we’ll break down each feature into simple steps (logic written in plain English).
+(Write here)
 
 ---
 
