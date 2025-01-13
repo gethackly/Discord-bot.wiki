@@ -21,8 +21,6 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 
 ### Pseudocode for Contributors to Complete
 
----
-
 #### **🅰️ Project Management Part**
 
 **a) Create a dedicated channel for each project**
@@ -45,6 +43,7 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 - How should we handle the case when a member leaves the project?
   - What should we check before removing a member?
   - How do we send a notification of the departure?
+
 
 #### **🅱️ GitHub Integration Part**
 
