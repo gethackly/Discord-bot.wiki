@@ -27,7 +27,7 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 - What should happen when a user requests to create a project?
   - How do we check if the user has the necessary permissions?
   - How do we check if the channel already exists?
-  - What should we include when creating the channel (e.g., description, objectives)?
+  - What should we include when creating the channel (e.g., nothing, description, objectives)?
   - What confirmation or message should we send to the user?
 
 **b) List all contributors for a project**
