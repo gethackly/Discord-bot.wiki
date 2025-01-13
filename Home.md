@@ -46,8 +46,6 @@ The Project Task Bot will assist in managing and tracking projects within the Di
   - What should we check before removing a member?
   - How do we send a notification of the departure?
 
----
-
 #### **🅱️ GitHub Integration Part**
 
 **a) Fetch and display the latest commits for a project**
