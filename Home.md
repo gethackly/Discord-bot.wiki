@@ -18,7 +18,55 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 ---
 
 # 2️⃣ Pseudocode the Features
-(Write here)
+
+### Pseudocode for Contributors to Complete
+
+---
+
+#### **🅰️ Project Management Part**
+
+**a) Create a dedicated channel for each project**
+- What should happen when a user requests to create a project?
+  - How do we check if the user has the necessary permissions?
+  - How do we check if the channel already exists?
+  - What should we include when creating the channel (e.g., description, objectives)?
+  - What confirmation or message should we send to the user?
+
+**b) List all contributors for a project**
+- How do we retrieve the list of contributors for a project?
+  - Where is this information stored (database, etc.)?
+  - How should we display the list clearly?
+
+**c) Notify contributors when a member joins or leaves a project**
+- How do we notify contributors when someone joins the project?
+  - What should we check before adding a member?
+  - How do we notify all project members?
+  
+- How should we handle the case when a member leaves the project?
+  - What should we check before removing a member?
+  - How do we send a notification of the departure?
+
+---
+
+#### **🅱️ GitHub Integration Part**
+
+**a) Fetch and display the latest commits for a project**
+- How do we fetch commits from a GitHub repository?
+  - Which API or method should we use?
+  - How should we display the commit information (e.g., commit message, author, date)?
+
+**b) Notify contributors about new commits in real-time**
+- How do we send a real-time notification when a new commit is pushed?
+  - Should we use a GitHub webhook for this?
+  - What should the notification message include to inform contributors?
+
+---
+
+### **Instructions for Contributors:**
+- Think through the missing steps for each feature.
+- Complete the sections by adding technical details while keeping it simple and clear.
+- Ask questions if any part seems unclear or too vague.
+
 
 ---
 
