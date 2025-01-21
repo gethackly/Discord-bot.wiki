@@ -1,4 +1,4 @@
-# 1️⃣ Define the Features
+# Define the Features
 We’ll first agree on what the bot will do (features, purpose, etc.).
 
 ### Overview
