@@ -11,7 +11,7 @@ The Project Task Bot will assist in managing and tracking projects within the Di
 - List all contributors involved in a specific project.
 - Notify contributors when a member joins or leaves a project.
 
-#### GitHub Integration
+GitHub Integration
 - Fetch and display the latest commits for a specified project using the GitHub API.
 - Notify contributors of new commits or updates in real-time.
 
